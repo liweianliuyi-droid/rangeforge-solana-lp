@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RangeForge — Official 1m33s Hackathon Demo Video</title>
+  <style>
+    body { margin: 0; background: #09090b; color: #f4f4f5; font-family: system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 32px 16px; box-sizing: border-box; }
+    .wrap { max-width: 1120px; width: 100%; }
+    .hdr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(245,158,11,0.15); border: 1px solid rgba(245,158,11,0.38); color: #fbbf24; font-family: monospace; font-size: 12px; }
+    h1 { margin: 6px 0 0; font-size: 22px; color: #fff; }
+    .btn { padding: 9px 16px; border-radius: 10px; background: #f59e0b; color: #09090b; font-weight: 700; font-size: 13px; text-decoration: none; }
+    video { width: 100%; border-radius: 16px; border: 1px solid #27272a; box-shadow: 0 24px 64px rgba(0,0,0,0.8); background: #000; }
+    .chapters { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .ch { padding: 10px 14px; border-radius: 10px; background: #121216; border: 1px solid #27272a; cursor: pointer; font-size: 12.5px; color: #d4d4d8; transition: border-color 0.15s; }
+    .ch:hover { border-color: #f59e0b; color: #fff; }
+    .ch strong { color: #fbbf24; font-family: monospace; display: block; margin-bottom: 2px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hdr">
+      <div>
+        <span class="badge">COINGECKO API × SUPERTEAM "LONG TAIL" HACKATHON · TRADING &amp; FINANCIAL MARKETS</span>
+        <h1>RangeForge — Solana CLMM LP Planner &amp; No-Bias DEX Backtester (1:33 Demo)</h1>
+      </div>
+      <a class="btn" href="https://github.com/liweianliuyi-droid/rangeforge-solana-lp" target="_blank">View GitHub Repository →</a>
+    </div>
+    <video id="player" controls playsinline preload="metadata" src="./rangeforge_demo.mp4"></video>
+    <div class="chapters">
+      <div class="ch" onclick="seek(1)"><strong>00:01 · Scene 1</strong>Tokenized Tesla (TSLA / USDC) Orca Whirlpool Backtest</div>
+      <div class="ch" onclick="seek(26)"><strong>00:26 · Scene 2</strong>NVDA / SOL $25K ±5% Ticks &amp; Jupiter Single-Sided Zap</div>
+      <div class="ch" onclick="seek(45)"><strong>00:45 · Scene 3</strong>Tokenized Gold (PAXG) 90-Day Macro Regime</div>
+      <div class="ch" onclick="seek(61)"><strong>01:01 · Scene 4</strong>Exposing Auto-Vault Rebalance Slippage Bleed</div>
+      <div class="ch" onclick="seek(77)"><strong>01:17 · Scene 5</strong>Cross-DEX Venue Comparator (Raydium vs Orca vs Meteora)</div>
+    </div>
+  </div>
+  <script>
+    function seek(t) { const v = document.getElementById('player'); v.currentTime = t; v.play(); }
+  </script>
+</body>
+</html>
